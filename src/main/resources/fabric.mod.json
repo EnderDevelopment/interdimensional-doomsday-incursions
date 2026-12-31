@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "doomsday_invasions",
+  "version": "1.0.0",
+  "name": "Doomsday Invasions",
+  "description": "Other dimensions invade the Overworld as doomsday incursions. Stop them with Nether Star Bombs or Beacon Lasers, or fuse the dimensions to end the war forever.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.doomsdayinvasions.DoomsdayMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
